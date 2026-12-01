@@ -2,7 +2,7 @@
 
 Effective date: 30 November 2026
 
-Safety Exam Prep ("the app") is published by HSE Master (Jerome Jacob Aradan), India. Contact: jeromejaradan@gmail.com
+Safety Exam Prep ("the app") is published by Jerome Jacob Aradan, India. Contact: jeromejaradan@gmail.com
 
 ## 1. Information stored on your device
 
